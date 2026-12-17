@@ -1,5 +1,12 @@
 # NEXT
 
+## 2026-12-12 (scheduled run): project write-up
+
+- **Built:** `docs/BRIEF.md` ("Ledgerleave in Brief", opens with the At-a-glance block) and `docs/WRITEUP.md` (technical write-up), on branch `docs/writeup-2026-12-11` cut from `main` `d54b0fa`. Docs only; every claim cites a decision, file or PR.
+- **Decided:** D-65 (file names chosen because the countersign/speed-to-lead reference returned 403; week three "not verified"; CLOSEOUT.md kept; model-fit check not askable unattended).
+- **Left open (Shane):** rename the files if countersign's layout differs; merge the draft PR (production repo; docs-only, so Vercel's ignore step skips the build); confirm `MIGRATE_URL` is set in Vercel Production (PR #11) and which build is live — both not verified here.
+- **Gate:** no markdown lint script in `package.json`; diff is 4 markdown files. CI: pending at push; result in the PR body.
+
 ## ▶ Next: post Ledger 135/136 (production look done 2026-10-29)
 
 v1.4.0 merged (PR #4, `3540976`, CI `ci` + `modules-removed` green): `filterListedOrgs` hides archived orgs on `/onboarding` and `/demo` (D-61).
